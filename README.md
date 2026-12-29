@@ -1,7 +1,9 @@
 # NIMBUS
 Proyecto de fin de carrera
 
-<video src="https://github.com/user-attachments/assets/81e3e7e6-f69b-4400-98c2-996ae0d57bc2" autoplay loop muted playsinline width="600"></video>
+
+https://github.com/user-attachments/assets/07ed55fb-0d00-446d-b795-4b0da5c4fb97
+
 
 ## Organización del repositorio
 
