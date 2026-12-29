@@ -1,0 +1,19 @@
+﻿indicador,valor
+Archivo,potencia_activa_exportada.csv
+Período analizado: primer día,2023-06-01
+Período analizado: último día,2025-05-31
+Días analizados,731
+Resolución temporal (min),5.0
+Criterio diurno,cos(z) >= 0.1219
+Potencia de referencia (100 %) (kW),10000.0
+Intervalos totales,210528
+Intervalos diurnos,94762
+Intervalos nocturnos,115766
+Horas diurnas promedio por día (h),10.802781577747378
+Vacíos nocturnos tomados como 0 kW (n),105616
+Huecos diurnos excluidos del cálculo (n),438
+  como % de los intervalos diurnos,0.46221059074312487
+Registros con dato durante la noche (n),10150
+Horas con potencia >= 99 % del límite (h),1029.4166666666665
+  promedio por año (h/año),514.3562756497947
+Potencia máxima registrada (kW),10007.68

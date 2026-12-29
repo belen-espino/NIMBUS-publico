@@ -1,0 +1,2 @@
+Escenario,Registros_Analizados_1min,Irradiacion_Equivalente_kWh_m2,Energia_Simulada_kWh,Energia_Teorica_STC_kWh,Energia_Teorica_Corregida_kWh,Temp_Modulo_Promedio_C,PR_Estandar_Pct,PR_25C_Corregido_Pct,Pct_Loss_BT_DC,Pct_Loss_BT_AC,Pct_Loss_INV,Pct_Loss_Trafo,Pct_Loss_MT,Pct_Loss_Total
+escenario_3_2024-12-21,147,1.863,20150.42,24865.35,24031.17,32.58,81.04,83.85,1.131,0.508,9.258,0.45,0.058,11.405

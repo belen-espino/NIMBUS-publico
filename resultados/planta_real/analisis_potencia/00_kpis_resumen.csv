@@ -1,0 +1,20 @@
+﻿indicador,unidad,Año 1 (2023-06 a 2024-05),Año 2 (2024-06 a 2025-05),Total
+Días analizados,días,366,365,731
+Energía generada (suma de inversores),MWh,19268.26,21219.95,40488.21
+Energía exportada (medidor),MWh,19134.78,21203.74,40338.52
+Potencia pico de la planta (inversores),kW,10286.3,10142.11,10286.3
+Potencia pico exportada (medidor),kW,10007.68,10006.96,10007.68
+Factor de capacidad s/ potencia nominal de inversores,%,20.41,22.53,21.47
+Factor de capacidad s/ límite de exportación,%,21.78,24.21,22.99
+Horas equivalentes anuales (energía anual / potencia nominal),kWh/kW·año,1787.5,1973.95,1880.6
+Energía media diaria,MWh/día,52.65,58.14,55.39
+Día récord de energía,fecha (MWh),2023-12-08 (113.0),2024-12-22 (111.9),2023-12-08 (113.0)
+Energía media diaria en verano,MWh/día,69.86,80.51,75.16
+Energía media diaria en otoño,MWh/día,41.61,53.38,47.49
+Energía media diaria en invierno,MWh/día,41.29,37.46,39.38
+Energía media diaria en primavera,MWh/día,58.06,61.72,59.89
+Días con recorte por límite de exportación,días,136,129,265
+Horas en el límite de exportación,h,523.42,501.83,1025.25
+Energía recortada: cota superior (todos los días con recorte),MWh,395.94,381.14,777.08
+  como % de (exportada + cota superior),%,2.03,1.77,1.89
+Intervalos con algún inversor sin dato,%,0.63,0.51,0.57

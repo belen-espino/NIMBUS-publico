@@ -1,0 +1,17 @@
+﻿indicador,valor
+Inicio del período analizado,2023-06-01 00:00:00
+Fin del período analizado,2025-06-01 00:00:00
+Resolución temporal [min],5.0
+Cantidad de inversores,50
+Potencia nominal total de inversores [kW],10750.0
+Límite de exportación considerado [kW],10000.0
+Intervalos totales,210528
+Intervalos con algún inversor sin dato [%],0.572
+"  de ellos, con reporte parcial (algunos inversores) [%]",0.532
+"  de ellos, sin ningún inversor reportando [%]",0.041
+Medidor: vacíos totales en el archivo [%],50.38
+"Medidor: vacíos con inversores < 1 % de la nominal (noche, amanecer, atardecer) tomados como 0 kW [n]",105512
+"Medidor: vacíos con la planta produciendo (>= 1 % de la nominal), sin rellenar [n]",542
+Medidor: potencia máxima [kW],10007.68
+Inversores: potencia máxima individual [kW],215.0
+Inversores: potencia máxima de la planta (suma) [kW],10210.67
